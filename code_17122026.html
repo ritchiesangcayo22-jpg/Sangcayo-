@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colegio de Upi Inc. | BSIT-1B Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Colegio de Upi Inc.</h1>
+        <h2>BSIT - 1B Student Portal</h2>
+
+        <div id="loginBox" class="box">
+            <h3>Login</h3>
+            <button onclick="simulateGoogleLogin()" class="googleBtn">Sign in with Google</button>
+            <hr>
+            <input type="email" id="loginEmail" placeholder="Email">
+            <input type="password" id="loginPass" placeholder="Password">
+            <button onclick="login()" class="btn">Login</button>
+            <p>Don't have an account? <a href="#" onclick="showRegister()">Create Account</a></p>
+        </div>
+
+        <div id="registerBox" class="box hidden">
+            <h3>Create Student Account</h3>
+            <input type="text" id="fullname" placeholder="Full Name">
+            <input type="text" id="username" placeholder="Username">
+            <input type="text" id="idno" placeholder="Student ID No.">
+            <input type="email" id="regEmail" placeholder="Email">
+            <input type="password" id="regPass" placeholder="Password">
+            <input type="password" id="confirmPass" placeholder="Confirm Password">
+            <button onclick="register()" class="btn">Register</button>
+            <p>Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+        </div>
+
+        <div id="dashboard" class="box hidden">
+            <h3>Welcome, <span id="dispName"></span>!</h3>
+            <p><strong>Username:</strong> <span id="dispUser"></span></p>
+            <p><strong>Student ID:</strong> <span id="dispID"></span></p>
+            <p><strong>Email:</strong> <span id="dispEmail"></span></p>
+            <button onclick="logout()" class="btn logout">Logout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
